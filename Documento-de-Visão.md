@@ -6,4 +6,10 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 
 A direção busca uma solução em software para substituir a forma manual de identificação da entrega e posse das chaves e seus servidores e alunos.
 O software, a ser implementado, deve permitir identificar o servidor e/ou aluno da posse de chave,assim como quando(data e hora)esta foi entregue e devolvida.a solução não implementa a reserva de espaços da escola.
- 
+##1.3 Visão geral 
+Este documento descreve os detalhes sobre as características do software Escola X a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
+# 2.0 Posição
+## 2.1 Oportunidade de Negócios
+  
+
+## 2.2 Instrução do problema
