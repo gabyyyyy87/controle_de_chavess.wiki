@@ -4,12 +4,17 @@ Este documento tem como objetivo definir e organizar as características sobre o
 ## 1.2 Escopo
 Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da entrega e posse das chaves dos setores em escola .
 
-A direção busca uma solução em software para substituir a forma manual de identificação da entrega e posse das chaves e seus servidores e alunos.
+A direção busca uma solução em software para substituir a forma manual de identifimcação da entrega e posse das chaves e seus servidores e alunos.
 O software, a ser implementado, deve permitir identificar o servidor e/ou aluno da posse de chave,assim como quando(data e hora)esta foi entregue e devolvida.a solução não implementa a reserva de espaços da escola.
-##1.3 Visão geral 
-Este documento descreve os detalhes sobre as características do software Escola X a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
+## 1.3 Visão geral 
+Este documento descreve os detalhes sobre as características do software do gerenciamento de chaves , especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
 # 2.0 Posição
 ## 2.1 Oportunidade de Negócios
   
 
 ## 2.2 Instrução do problema
+| o problema seria| dificuldade dificuldade de contolar/monitorar entrega das chaves de setores |
+| --------- | ---------- |
+| que afeta| professores,alunos,servidores|
+| cujo impacto é| atrasar aula,não ter limpeza dos ambientes,não saber com quem está,troca de fechadura|
+| e uma boa solução seria| uma aplicação web/mobile para cadastro das chaves e dos responsáveis
