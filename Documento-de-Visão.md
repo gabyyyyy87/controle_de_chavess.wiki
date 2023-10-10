@@ -13,8 +13,16 @@ Este documento descreve os detalhes sobre as características do software do ger
   
 
 ## 2.2 Instrução do problema
-| o problema seria| dificuldade dificuldade de contolar/monitorar entrega das chaves de setores |
+| o problema seria| dificuldade dificuldade de controlar/monitorar entrega das chaves de setores |
 | --------- | ---------- |
-| que afeta| professores,alunos,servidores|
+| que afeta| professores,alunos,servidores,re |
 | cujo impacto é| atrasar aula,não ter limpeza dos ambientes,não saber com quem está,troca de fechadura|
-| e uma boa solução seria| uma aplicação web/mobile para cadastro das chaves e dos responsáveis
+| e uma boa solução seria| uma aplicação web/mobile para cadastro das chaves e dos responsáveis|
+## 2.3 Instrução de posição do produto 
+| Para| o corpo docente e responsáveis |
+| --------- | ---------- |
+| que| |
+| o(a)||
+| que||
+| diferente do| |
+| nosso produto||
