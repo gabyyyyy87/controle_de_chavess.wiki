@@ -30,7 +30,7 @@ Este documento descreve os detalhes sobre as características do software do ger
 ## 3.1 Resumo da parte interessada
 | Nome| Descrição |Responsabilidade
 | --------- | ---------- |----------|
-| que| |
+| Equipe de desenvolvimento |Estudantes e servidores do IFPI Campus Angical |Desenvolver e implementar essa aplicação web|
 | o(a)||
 | que||
 | diferente do| |
