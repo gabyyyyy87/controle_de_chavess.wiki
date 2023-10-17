@@ -31,10 +31,9 @@ Este documento descreve os detalhes sobre as características do software do ger
 | Nome| Descrição |Responsabilidade
 | --------- | ---------- |----------|
 | Equipe de desenvolvimento |Estudantes e servidores do IFPI Campus Angical |Desenvolver e implementar essa aplicação web|
-| o(a)||
-| que||
-| diferente do| |
-| nosso produto||
+| Equipe de Gestão de Projeto|Estudantes e servidores do IFPI Campus Angical|Gerir o Desenvolvimento dessa aplicação |
+| Cliente|Os próprios alunos e servidores do IFPI Campus Angical|Organizar horários ,evitando conflitos
+
 ## 3.2 Principais necessidades da parte interessada 
 | Para| o corpo docente e responsáveis |
 | --------- | ---------- |
