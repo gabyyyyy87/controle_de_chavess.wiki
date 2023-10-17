@@ -26,3 +26,5 @@ Este documento descreve os detalhes sobre as características do software do ger
 | que||
 | diferente do| |
 | nosso produto||
+# 03 Descrições da parte interessada e do usuário 
+## 3.1 Resumo da parte interessada
