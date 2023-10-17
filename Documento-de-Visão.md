@@ -33,4 +33,11 @@ Este documento descreve os detalhes sobre as características do software do ger
 | Equipe de desenvolvimento| |
 | Equipe de Gestão de Projeto| |
 | Clientes| |
-## 3.2 Principais ncessidades da parte interessada 
+## 3.2 Principais necessidades da parte interessada 
+| Para| o corpo docente e responsáveis |
+| --------- | ---------- |
+| que| |
+| o(a)||
+| que||
+| diferente do| |
+| nosso produto||
