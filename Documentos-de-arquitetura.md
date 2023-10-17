@@ -13,7 +13,7 @@ https://app.diagrams.net/#G1dYBZr2KCYlqHZHDoycVZTsOOreRdyIix
 |Secretário|também terá mais controle com as chaves|
 ## 2.2 Descrições de Casos de Uso
 |Caso de uso |Descrição|
-| __________ | __________ |
+| ----------| ---------- |
 |01.ter disponibilidade |conseguir ter espaço no laboratório por ter praticidade em reserva|
 |02.Não gerar conflitos|não causar dúvidas nos servidores|
 # 3.0 Visão lógica
