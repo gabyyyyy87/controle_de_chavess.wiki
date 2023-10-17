@@ -33,3 +33,4 @@ Este documento descreve os detalhes sobre as características do software do ger
 | Equipe de desenvolvimento| |
 | Equipe de Gestão de Projeto| |
 | Clientes| |
+## 3.2 Principais ncessidades da parte interessada 
