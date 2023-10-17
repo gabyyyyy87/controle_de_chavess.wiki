@@ -29,7 +29,7 @@ Este documento descreve os detalhes sobre as características do software do ger
  os trabalhos e também garante mais organização |
 # 03 Descrições da parte interessada e do usuário 
 ## 3.1 Resumo da parte interessada
-| Nome| Descrição |
+| Nome| Descrição |Responsabilidade
 | --------- | ---------- |
 | que| |
 | o(a)||
