@@ -36,13 +36,8 @@ Este documento descreve os detalhes sobre as características do software do ger
 
 ## 3.2 Principais necessidades da parte interessada 
 | Necessidade| Prioridade |Interesses|Solução Atual|Solução proposta|
-| --------- | ---------- |----------|----------|----------|
-
-| que| |
-| o(a)||
-| que||
-| diferente do| |
-| nosso produto||
+| --------- | ---------- |----------|----------|---------| 
+|Gerir o controle das chaves dos laboratórios |Alta|Organização e controle de horários|Horários aleatórios sem conhecimento de um servidor sobre o outro |Criar e gerir uma aplicação web do controle dessas chaves facilitando todo o andamento da coisa|
 # 4.0 Visão geral do produto 
 ## 4.1 Perspectiva do produto
 O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos laboratórios para servidores,alunos.
