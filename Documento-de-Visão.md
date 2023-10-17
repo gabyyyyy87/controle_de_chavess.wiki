@@ -43,3 +43,6 @@ Este documento descreve os detalhes sobre as características do software do ger
 | que||
 | diferente do| |
 | nosso produto||
+# 4.0 Visão geral do produto 
+## 4.1 Perspectiva do produto
+O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos laboratórios para servidores,alunos.
