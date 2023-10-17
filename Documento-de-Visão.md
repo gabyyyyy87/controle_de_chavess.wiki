@@ -28,11 +28,13 @@ Este documento descreve os detalhes sobre as características do software do ger
 | nosso produto||
 # 03 Descrições da parte interessada e do usuário 
 ## 3.1 Resumo da parte interessada
-| Nome| Descrição |Responsabilidade|
+| Para| o corpo docente e responsáveis |
 | --------- | ---------- |
-| Equipe de desenvolvimento| |
-| Equipe de Gestão de Projeto| |
-| Clientes| |
+| que| |
+| o(a)||
+| que||
+| diferente do| |
+| nosso produto||
 ## 3.2 Principais necessidades da parte interessada 
 | Para| o corpo docente e responsáveis |
 | --------- | ---------- |
