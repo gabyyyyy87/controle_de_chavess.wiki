@@ -21,14 +21,15 @@ Este documento descreve os detalhes sobre as características do software do ger
 ## 2.3 Instrução de posição do produto 
 | Para| o corpo docente e responsáveis |
 | --------- | ---------- |
-| que| |
-| o(a)||
-| que||
-| diferente do| |
-| nosso produto||
+| que| necessita de um controle sobre os laboratórios de forma organizada|
+| o(a)|as chaves serão aplicações web|
+| que|facilitam o conhecimento sobre horários possíveis para servidores e alunos|
+| diferente do|método onde os professores ,principalmente, não conseguem ter acesso a esse conhecimento |
+| nosso produto|é uma alternativa que facilita
+ os trabalhos e também garante mais organização |
 # 03 Descrições da parte interessada e do usuário 
 ## 3.1 Resumo da parte interessada
-| Para| o corpo docente e responsáveis |
+| Nome| Descrição |
 | --------- | ---------- |
 | que| |
 | o(a)||
