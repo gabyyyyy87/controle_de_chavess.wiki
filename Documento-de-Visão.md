@@ -35,8 +35,9 @@ Este documento descreve os detalhes sobre as características do software do ger
 | Cliente|Os próprios alunos e servidores do IFPI Campus Angical|Organizar horários ,evitando conflitos
 
 ## 3.2 Principais necessidades da parte interessada 
-| Para| o corpo docente e responsáveis |
-| --------- | ---------- |
+| Necessidade| Prioridade |Interesses|Solução Atual|Solução proposta|
+| --------- | ---------- |----------|----------|----------|
+
 | que| |
 | o(a)||
 | que||
