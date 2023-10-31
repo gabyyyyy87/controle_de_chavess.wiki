@@ -1,5 +1,5 @@
 |Identificador|História|Pontuação
 |----------|----------|---------|
 |US01|Eu Como Coordenador Gostaria de autorizar usuários a pegar uma chaveGostaria de poder acessar esses registros feitos e ter um certo controle sobre esses além de poder autorizar outros usuários a pegarem as chaves|0|
-|US02|irá ter mais organização no seu trabalho e praticidade|
-|Us03|também terá mais controle com as chaves|
+|US02|Eu Como Professor Gostaria de receber uma notificação ou uma espécie de lembrete quando estiver próximo do horário de devolução da chave, Gostaria de solicitar o uso de alguma chave e gostaria de autorizar alunos a pegar alguma chave através de algum tipo de termo ou registro|1|
+|Us03|Eu Como Vigilante gostaria de saber quais as chaves que não foram devolvidasGostaria de receber as chaves de volta ao final do uso delas, gostaria de ter algum registro de quem solicitou o uso das chaves e algum registro de possiveis trocas de chaves entre usuários|02|
