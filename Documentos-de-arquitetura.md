@@ -4,7 +4,7 @@ Este documento possui como finalidade mostrar a parte da arquitetura dessa aplic
 ## 1.2 Escopos
 Este documento mostra o processo que será utilizado para criar e gerir essa aplicação 
 # 2.0 Visão dos Casos de Uso
-![Diagrama sem nome-Página-1 drawio](https://github.com/gabyyyyy87/controle_de_chavess/assets/147503184/c48f2ab1-18ab-4ddd-b000-1bf77b6ed193)
+https://app.diagrams.net/#G1dYBZr2KCYlqHZHDoycVZTsOOreRdyIix
 
 ## 2.1 Atores de Casos de Uso
 |Ator|Descrição |
