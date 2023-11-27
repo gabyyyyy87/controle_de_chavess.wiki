@@ -9,9 +9,10 @@ este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 2.1 Atores de Casos de Uso
 |Ator|Descrição |
 |----------|----------|
-|Aluno|terá mais liberdade e conhecimento sobre suas aulas|
+|Aluno|terá mais liberdade e conhecimento sobre suas aulas e terá mais acesso aos laborátorios|
 |professor|irá ter mais organização no seu trabalho e praticidade|
-|Secretário|também terá mais controle com as chaves|
+|Coordenador|também terá mais controle com as chaves,autorizando o uso dela|
+|Vigilante|autorizará os pedidos de uso da chave junto do coordenador
 ## 2.2 Descrições de Casos de Uso
 |Caso de uso |Descrição|
 | ----------| ---------- |
