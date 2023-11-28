@@ -24,7 +24,7 @@ este artefato documenta assuntos relacionados a visões de casos de uso e de ló
   
 ## 3.2 Colaboração entre Classes
 O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
-###3.2.1 Cartão CRC
+###  3.2.1 Cartão CRC
 ![Captura de tela de 2023-11-28 13-36-46](https://github.com/gabyyyyy87/controle_de_chavess/assets/147503184/364089ff-9f15-4329-8564-46b5f27e39fb)
 
 
