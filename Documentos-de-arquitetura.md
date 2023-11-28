@@ -26,9 +26,35 @@ este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
 ###  3.2.1 Cartão CRC
 ![Captura de tela de 2023-11-28 13-36-46](https://github.com/gabyyyyy87/controle_de_chavess/assets/147503184/364089ff-9f15-4329-8564-46b5f27e39fb)
+### 3.2.2 Lógica das Responsabilidades
+Classe: Posse 
+
+Responsabilidade: cadastrar() - Cadastrar a posse de uma chave para um usuário.
+
+* Criar um objeto usuário com os dados recebidos.
+* Criar um objeto chave com os dados recebidos.
+* Verificar se o usuário e chave existem.
+* Verificar se a chave está disponível para uma nova posse.
+* Verificar se o usuário tem autorização para receber a posse da chave.
 
 
+Responsabilidade:emAberto() -Listar as chaves não devolvidas.
 
+* verificar a posse das chaves com data de devolução pendentes
+* verificar usuário que está com a posse da chave
+
+Responsabilidade:transferir(usuario) -Transferir a posse de um usuário pra outro
+
+* Verificar o cadastro do usuário
+* Verificar se ele tem autorização
+* Verificar quem está com a posse atual
+* Retirar a posse desse atual usuário
+* Cadastrar o novo usuário
+
+Responsabilidade:pesquisar(chave) - Pesquisar com quem a chave se encontra 
+  
+* Verificar se a chave está cadastrada
+* Verificar se a posse está aberta
 
 
 
