@@ -1,4 +1,4 @@
 # Equipe
 | Nome | Responsabilidade | E-mail | Github |
 | --------- | ---------- | --------- | --------- |
-| Gabrielly | xxxxxxxxxx | gabriellycruzpires@gmail.com | gabyyyyy87 |
+| Gabrielly | faz tudo | gabriellycruzpires@gmail.com | gabyyyyy87 |
