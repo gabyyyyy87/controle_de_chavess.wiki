@@ -16,8 +16,7 @@ este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 2.2 Descrições de Casos de Uso
 |Caso de uso |Descrição|
 | ----------| ---------- |
-|UC01- Transferir a chave|Transferir a posse da chave para outro usuário| |UC02- Pesquisar posse da chave|
-|Pesquisar o usuário em que a chave de certo departamento está sendo utilizada |
+|UC01- Transferir a chave|Transferir a posse da chave para outro usuário| |UC02- Pesquisar posse da chave|Pesquisar o usuário em que a chave de certo departamento está sendo utilizada |
 |Uc03- Cadastrar entrega da chave |Cadastrar a posse da chave para o usuário que está a utilizando |
 |UC04- Devolução de uma chave|Cadastrar a devolução de uma chave|
 |UC05- sobre a posse das chaves|Cadastrar novas chaves, remover chaves e editar dados sobre a chave
