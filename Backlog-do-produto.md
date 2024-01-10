@@ -1,6 +1,6 @@
 |Identificador|História|Pontuação
 |----------|----------|---------|
-|US01|Eu Como Coordenador Gostaria de autorizar usuários a pegar uma chave |0|
+|US01|Eu Como Coordenador gostaria de autorizar usuários a pegar uma chave |0|
 |US02|Eu como Coordenador gostaria de poder acessar esses registros feitos e ter um certo controle sobre esses além de poder autorizar outros usuários a pegarem as chaves|0|
 |US03| Eu como Coordenador gostaria de poder acessar esses registros feitos e ter um certo controle sobre esses além de poder autorizar outros usuários a pegarem as chaves|0|
 |US04|Eu como Professor gostaria de poder acessar esses registros feitos e ter um certo controle sobre esses além de poder autorizar outros usuários a pegarem as chaves|0|
