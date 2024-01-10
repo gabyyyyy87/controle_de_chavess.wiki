@@ -45,6 +45,8 @@ Responsabilidade:emAberto() -Listar as chaves não devolvidas.
 
 * verificar a posse das chaves com data de devolução pendentes
 * verificar usuário que está com a posse da chave
+ 
+Responsabilidade:retirar() 
 
 Responsabilidade:transferir(usuario) -Transferir a posse de um usuário pra outro
 
