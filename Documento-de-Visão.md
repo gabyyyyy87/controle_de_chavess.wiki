@@ -1,10 +1,10 @@
 # 1.Introdução
 ## 1.1 Próposito
-Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento do controle de chaves
+Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento de uma aplicação web de controle de chaves 
 ## 1.2 Escopo
 Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da entrega e posse das chaves dos setores em escola .
 
-A direção busca uma solução em software para substituir a forma manual de identifimcação da entrega e posse das chaves e seus servidores e alunos.
+A direção busca uma solução em software para substituir a forma manual de identificação da entrega e posse das chaves e seus servidores e alunos.
 O software, a ser implementado, deve permitir identificar o servidor e/ou aluno da posse de chave,assim como quando(data e hora)esta foi entregue e devolvida.a solução não implementa a reserva de espaços da escola.
 ## 1.3 Visão geral 
 Este documento descreve os detalhes sobre as características do software do gerenciamento de chaves , especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
@@ -15,17 +15,17 @@ Este documento descreve os detalhes sobre as características do software do ger
 ## 2.2 Instrução do problema
 | o problema seria| dificuldade dificuldade de controlar/monitorar entrega das chaves de setores |
 | --------- | ---------- |
-| que afeta| professores,alunos,servidores,re |
-| cujo impacto é| atrasar aula,não ter limpeza dos ambientes,não saber com quem está,troca de fechadura|
-| e uma boa solução seria| uma aplicação web/mobile para cadastro das chaves e dos responsáveis|
+| que afeta| professores,alunos,servidores. |
+| cujo impacto é| falta do controle das chaves |
+| e uma boa solução seria| uma aplicação em software para cadastrar as informações sobre as chaves e os  responsáveis|
 ## 2.3 Instrução de posição do produto 
 | Para| o corpo docente e responsáveis |
 | --------- | ---------- |
-| que| necessita de um controle sobre os laboratórios de forma organizada|
-| o(a)|as chaves serão aplicações web|
-| que|facilitam o conhecimento sobre horários possíveis para servidores e alunos|
-| diferente do|método onde os professores ,principalmente, não conseguem ter acesso a esse conhecimento |
-| nosso produto|é uma alternativa que facilita os trabalhos e também garante mais organização |
+| que| necessitam de um controle sobre a posse das chaves|
+| o(a)|Software de posse de chaves|
+| que|facilita o conhecimento sobre a posse das chaves,o responsável naquele momento,data/hota e etc|
+| diferente do|método onde os servidores tem que fazer de forma "manual" ,menos organizada|
+| nosso produto|é uma alternativa que garante mais organização e controle |
 # 03 Descrições da parte interessada e do usuário 
 ## 3.1 Resumo da parte interessada
 | Nome| Descrição |Responsabilidade
