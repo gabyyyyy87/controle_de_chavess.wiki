@@ -10,5 +10,5 @@
 |US08|Eu Como Estudante gostaria de poder solicitar o uso das chaves através da permissão de algum responsável|0|
 |US09|Eu como Estudante gostaria de poder acessar essa aplicação web/mobile e gostaria de usar os laboratórios em horários vagos ou situações especificas|0|
 |US10|Eu como Estudante gostaria de ser capaz de atualizar o status de uma chave por exemplo,  disponível em uso, perdida) para que possamos manter o controle preciso do estado atual de cada chave|0|
-|US11|Eu como Estudante gostaria de receber uma notificação quando uma chave é marcada como perdida para que possamos tomar as medidas necessárias para substitui-la|0|
+|US12|Eu como Estudante gostaria de receber uma notificação quando uma chave é marcada como perdida para que possamos tomar as medidas necessárias para substitui-la|0|
 |US11|Eu como Monitor quero ser capaz de cadastrar novas chaves no sistema para que possamos acompanhar todas as chaves disponíveis|0|
