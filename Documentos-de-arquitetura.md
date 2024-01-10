@@ -9,15 +9,17 @@ este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 2.1 Atores de Casos de Uso
 |Ator|Descrição |
 |----------|----------|
-|Aluno|terá a possibilidade de usar as chaves usando essa aplicação para registrar o uso da chave|
-|professor|irá ter mais organização no seu trabalho e praticidade|
-|Coordenador|também terá mais controle com as chaves,autorizando o uso dela|
-|Vigilante|autorizará os pedidos de uso da chave junto do coordenador
+|Aluno|O aluno irá registrar quando pegar, transferir e fizer a devolução da chave e poderá consultar seus dados|
+|Professor|O professor irá autorizar o uso da chave, transferir cadastrar novas chaves e poderá consultar a posse da chave e registrar quando pegar e devolver a chave|
+|Coordenador|O coordenador irá autorizar o uso da chave, transferir, cadastrar novas chaves, remover chave e poderá consultar os dados dos usuários.|
+|Vigilante|O Vigilante irá listar devolução pendente, cadastrar entrega e devolução da chave|
 ## 2.2 Descrições de Casos de Uso
 |Caso de uso |Descrição|
 | ----------| ---------- |
-|01.ter disponibilidade |conseguir ter espaço no laboratório por ter praticidade em reserva|
-|02.Não gerar conflitos|não causar dúvidas nos servidores|
+|UC01- Transferir a chave|Transferir a posse da chave para outro usuário| |UC02- Pesquisar posse da chave|Pesquisar o usuário em que a chave de certo departamento está sendo utilizada |
+|Uc03- Cadastrar entrega da chave |Cadastrar a posse da chave para o usuário que está a utilizando |
+|UC04- Devolução de uma chave|Cadastrar a devolução de uma chave|
+|UC05- sobre a posse das chaves|Cadastrar novas chaves, remover chaves e editar dados sobre a chave
 # 3.0 Visão lógica
 ## 3.1 Classe
 ![Diagrama de classes drawio drawio](https://github.com/gabyyyyy87/controle_de_chavess/assets/147503184/f73a928d-2652-4a33-b267-3c790af4a329)
